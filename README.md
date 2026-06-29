@@ -32,27 +32,9 @@ Este proyecto fue creado como práctica para aprender:
 - C#
 - Mixamo (modelos y animaciones)
 
-## 📁 Estructura básica
+## Itch.io
 
-Assets/
-├── Scripts/
-│ └── PlayerController.cs
-├── Animations/
-├── Models/
-└── Scenes/
-
-## 🚀 Cómo ejecutar
-
-1. Abrir el proyecto en Unity (versión recomendada: 2021+ o superior)
-2. Abrir la escena principal
-3. Presionar Play ▶️
-4. Usar las flechas del teclado para controlar el zombie
-
-## 📌 Notas
-
-- El sistema de input usa `Input.GetAxisRaw` / `Input.GetKey`
-- Asegúrate de que el Animator tenga correctamente configurado el parámetro `estaCaminando`
-- Root Motion debe estar desactivado
+https://vale-molina.itch.io/zombie-controller-prototype
 
 ---
 
